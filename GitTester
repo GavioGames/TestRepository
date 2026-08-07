@@ -1,6 +1,6 @@
 using System;
 
-system.writeline("Hello, World!");
-system.waitforinput();
+System.Console.WriteLine("Hello, World!");
+System.Console.WaitForInput();
 
-//wahoo this here's a comment because I can
+//this is a comment
