@@ -1,0 +1,4 @@
+using System;
+
+system.writeline("Hello, World!");
+system.waitforinput();
